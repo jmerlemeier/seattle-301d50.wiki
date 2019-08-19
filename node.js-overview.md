@@ -28,3 +28,5 @@ Node is great because it speaks JSON. Devs can use "one syntax from browser to s
 * [ESLint](https://www.sitepoint.com/up-and-running-with-eslint-the-pluggable-javascript-linter/)
 * [The Anatomy of a Modern JS App](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [How to Build a Node MVC app](https://www.sitepoint.com/node-js-mvc-application/)
+
+![Node.js](file:///Users/julie/Desktop/Screen%20Shot%202019-08-18%20at%2010.29.49%20PM.png)
