@@ -18,3 +18,23 @@
 * If you rock the interview, the interviewer will make it more challenging. 
 * Label sections: Problem Domain, I/O, Visualization, ect..
 * Refer back to visualization to catch potential bugs
+
+***
+
+Q: Write function that takes in an array that takes in animal names and it returns an array that added 'isCute' to the function. Use a template literal and .map.
+
+[squirrel, peacock, maramaduke, leopard] -------> [squirrel is cute, peacock is cute, maramaduke is cute, leopard is cute]
+
+//define variables!
+//create animalArray with animal names in strings.
+//declare a new array named cuteArray.
+//iterate over animalArray.
+//Adding ' is cute.' to the end of each animal.
+//.map will return my new array. 
+
+let animalArray = ['squirrel', 'peacock', 'maramaduke', 'leopard'];
+let cuteArray = [];
+const result = animalArray.map(animal => `${animal} is cute.`)
+console.log(result);
+
+
