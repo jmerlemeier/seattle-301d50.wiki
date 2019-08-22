@@ -68,3 +68,56 @@ ORDER BY column ASC/DESC;
 
 ###### Resources
 * https://sqlbolt.com/ lessons 1-4, 13-18
+
+
+
+***
+
+***
+
+# SQL, CACHE INVALIDATION
+### Normalization
+* Storing data across multiple tables
+* _Primary Key_: unique key that identifies a single entity. Used to join data in separate tables.
+* JOIN and INNER JOIN are synonyms
+
+```
+Select query with INNER JOIN on multiple tables
+SELECT column, another_table_column, …
+FROM mytable
+INNER JOIN another_table 
+    ON mytable.id = another_table.id
+WHERE condition(s)
+ORDER BY column, … ASC/DESC
+LIMIT num_limit OFFSET num_offset;
+```
+
+ANOTHER EXAMPLE:
+
+```
+SELECT title, domestic_sales, international_sales
+FROM movies
+  JOIN boxoffice
+    ON movies.id = boxoffice.movie_id
+WHERE international_sales > domestic_sales;
+```
+
+ANOTHER EXAMPLE:
+
+```
+SELECT title, rating
+FROM movies
+  JOIN boxoffice
+    ON movies.id = boxoffice.movie_id
+ORDER BY rating DESC;
+```
+
+***
+
+### What is LEFT JOIN, RIGHT JOIN or FULL JOIN?
+* You use these when you have asymmetric data.
+
+***
+
+###### Resources
+* https://sqlbolt.com/ lessons 6-7
