@@ -57,7 +57,8 @@ NOT IN (…)	String does not exist in a list	col_name NOT IN ("D", "E", "F")
 
 ***
 
-### How do I get my results alphabetized?
+### How do I get my results alphabetized? 
+* ORDER BY
 ```
 Select query with ordered results
 SELECT column, another_column, …
@@ -65,6 +66,22 @@ FROM mytable
 WHERE condition(s)
 ORDER BY column ASC/DESC;
 ```
+
+### How do I delete duplicate rows?
+* DISTINCT keyword will blindly remove duplicate row
+
+### What is LIMIT and OFFSET?
+* The LIMIT will reduce the number of rows to return, and the optional OFFSET will specify where to begin counting the number rows from.
+
+EXAMPLE: 
+```
+SELECT title, year 
+FROM movies
+ORDER BY year DESC
+LIMIT 4;
+```
+
+***
 
 ###### Resources
 * https://sqlbolt.com/ lessons 1-4, 13-18
