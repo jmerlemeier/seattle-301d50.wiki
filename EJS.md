@@ -179,7 +179,18 @@ function newSearch (request, response) {
 }
 
 function searchForBook (request, response) {
- response.render('pages/book-search');
+ let url = `http://www.googleapis.com/books/` 
+ if('request.body.search[0] === 'title'){
+  const query = `+intitle:${'dune'}`
+  url = url + query;
+ } else {
+    const query = `+inauthor:${'frank herbert'}`
+    url = url + query;
+   }
+ 
+ superagent.get(url),then(result => {
+  response.send(result.body);
+ })
 }
 
 app.listen(PORT, () => console.log(`app is running on PORT number ${PORT}`));
