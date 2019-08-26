@@ -123,6 +123,31 @@ app.get('/', function(request, response) { //set get route for route directory.
  <% } %>
 </ul>
 ```
+ 
+# notes from lecture with Nicholas C.
 
+* <%= .  this evaluates the javascript and prints the value onto the page.
+```
+//this sets the default view engine(used to render html) to be ejs.
+
+app.set('view engine', 'ejs');
+
+<ul>
+ <li><%= 'mango' %></li>
+ <li><%= myList[0] %></li>
+ <%= for(var i = 0; i < myList.length; i++) { %>
+ <li><%= myList[0] %></li>
+<% } %>
+</ul>
+```
+
+build route 'quantities' in server.js
+```
+//what file do you want to send? quantities.ejs
+//How do I send my quantities array to me ejs? 
+
+ANYTIME YOU SEE '%' you know you switched to javascript.
+```
+* [object Object] ---> a stringified object (not JSON). Means you accessed the object as a string.
 
 
