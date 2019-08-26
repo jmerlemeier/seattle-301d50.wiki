@@ -150,4 +150,64 @@ ANYTIME YOU SEE '%' you know you switched to javascript.
 ```
 * [object Object] ---> a stringified object (not JSON). Means you accessed the object as a string.
 
+***
 
+# GOOGLE BOOKS DEMO, using forms
+
+```
+//server.js
+
+'use strict' 
+
+const express = require('express')
+const superagent = require('superagent')
+
+const app = express();
+app.set('view engine', 'ejs');
+app.use(app.use(express.urlencoded({extended: true}));
+
+const PORT = process.env.PORT || 3000;
+
+app.get('/', newSearch);
+
+app.post('/book-search', searchForBook);
+
+//Route Handlers---------------------
+
+function newSearch (request, response) {
+ response.render('pages/index');
+}
+
+function searchForBook (request, response) {
+ response.render('pages/book-search');
+}
+
+app.listen(PORT, () => console.log(`app is running on PORT number ${PORT}`));
+
+```
+```
+index.ejs
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Book Search APP</h1>
+
+  <form action="" method="POST">
+  <fieldset>
+   <legend> Search by title or author </legend>
+   <label>
+
+   </label>
+  </fieldset>
+  </form>
+
+</body>
+</html>
+```
