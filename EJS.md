@@ -222,3 +222,10 @@ index.ejs
 </body>
 </html>
 ```
+
+### How do I get CSS to show up?
+* Add a CSS link to index.ejs
+* put style.css in public folder
+* Add app.use(express.static('./public')) to server.js
+in style.css
+
