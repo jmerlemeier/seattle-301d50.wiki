@@ -252,7 +252,7 @@ in style.css
 * <%- include('partials/onepartial') %>
 
 ### Go to onepartial.ejs
-* <h1>It is working.</h1>
+* `<h1>It is working.</h1>`
 * nodemon
 * refresh
 * we should see text in browser.
