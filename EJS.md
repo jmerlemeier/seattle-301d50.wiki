@@ -245,12 +245,14 @@ in style.css
 # EJS Partials, Walk through Code lesson 7
 ###### https://www.youtube.com/watch?v=3_xEEH4fTEk&t=0s&index=7&list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
 
-### layout.ejs
+### Create 'partials' directory in 'views' directory then create file called 'onepartial.ejs'
+
+### Go to layout.ejs
 * <%- body %>
 * <%- include('partials/onepartial') %>
 
-### onepartial.ejs
-* <h1>We can see you.</h1>
+### Go to onepartial.ejs
+* <h1>It is working.</h1>
 * nodemon
 * refresh
 * we should see text in browser.
