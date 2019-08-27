@@ -229,3 +229,40 @@ index.ejs
 * Add app.use(express.static('./public')) to server.js
 in style.css
 
+***
+
+
+# EJS Partials
+###### https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433
+
+### What are partials and when do I want to use them?
+* Partials make websites dynamic for tags you want to re-use across several pages of your site (Nav bar, footer, ect.)
+* EXAMPLE: create a file named navbar.ejs that contains only HTML and lives in views/partials/ directory. Then in views/home.ejs put `<%- include('partials/navbar') %>`
+* EXAMPLE: create a file named footer.ejs that contains only HTML and lives in views/partials/. Then in views/post.ejs put `<%- include('partials/navbar') %>`
+
+***
+
+# EJS Partials, Walk through Code lesson 7
+###### https://www.youtube.com/watch?v=3_xEEH4fTEk&t=0s&index=7&list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
+
+### layout.ejs
+* <%- body %>
+* <%- include('partials/onepartial') %>
+
+### onepartial.ejs
+* <h1>We can see you.</h1>
+* nodemon
+* refresh
+* we should see text in browser.
+
+
+
+
+
+
+
+
+
+
+
+
