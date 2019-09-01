@@ -66,8 +66,11 @@ parent > child
 .fadeIn()
 .animate()
 .on()
+
+EXAMPLE: $('li').html('Updated')  <-- Updates the content of the <li> to the text 'Updated'.
 ```
 
-
+###### Chaining: 
+`$('li[id="grocery"]').hide().delay(500).fadeIn(1400);`
 
 
