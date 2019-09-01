@@ -24,3 +24,48 @@
 
 `('li.hot').addClass('Complete')`  <-- jQuery Methods help you do something that that object.
 
+***
+
+# Why jQuery?
+* Easy to use
+* Add/Remove elements from the DOM tree
+* Show/Hide Forms
+* Handle Events
+* Handle AJAX requests
+* Cross-browser compatibility
+
+***
+
+## Some common selectors:
+```
+*   <-- selects all elements
+parent > child
+:nth-child(expr)
+
+###### New jQuery ones
+`:first`
+`:odd`
+`:hidden`
+`:input`
+`:radio`
+`:image`
+`:checked`
+
+## Common Methods
+```
+.html()
+.text()
+.append()
+.addClass()
+.attr()
+.filter()
+.show()
+.hide()
+.fadeIn()
+.animate()
+.on()
+```
+
+
+
+
