@@ -41,6 +41,7 @@
 *   <-- selects all elements
 parent > child
 :nth-child(expr)
+```
 
 ###### New jQuery ones
 `:first`
@@ -50,6 +51,7 @@ parent > child
 `:radio`
 `:image`
 `:checked`
+
 
 ## Common Methods
 ```
