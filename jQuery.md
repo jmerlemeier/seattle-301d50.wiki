@@ -110,6 +110,27 @@ $(function() {
 })
 ```
 
+***
+
+# Using .each()
+* Useful when you want to loop through each element in a section.
+* The _parameter_ of .each() is a function.
+* The function contains the statements you want to statements you want to run on EACH element.
+* Use `this` or `$(this)` to access the current element when inside the function.
+```
+$('li').each(function() {
+  let ids = this.id;
+  $(this).append(' <em class="order">' + ids + '</em>');  
+});
+```
+# Event Handling
+```
+$('li').on('click', function(event) {
+  eventType = event.type;
+});
+```
+
+#### Remember to load jQuery from a CDN (Content Delivery Network) in order for files to be served quickly.
 
 
 
