@@ -77,8 +77,45 @@ It is like align-items, but for individual items to be pulled out and manipulate
 }
 ```
 
+### flex-wrap: 
+property, which spreads out elements and accepts the following values:
+* nowrap: Every item is fit to a single line.
+* wrap: Items wrap around to additional lines.
+* wrap-reverse: Items wrap around to additional lines in reverse.
 
+```
+#pond {
+  display: flex;
+ flex-direction: column;
+ flex-wrap: wrap;
+}
+```
 
+### flex-flow
+The two properties flex-direction and flex-wrap are used so often together that the shorthand property flex-flow was created to combine them. This shorthand property accepts the value of one of the two properties separated by a space.
+* <flex-direction> <flex-flow>
+```
+#pond {
+  display: flex;
+ flex-flow: column wrap;
+}
+```
 
-
+### align-content _(not align-items)_
+You can use align-content to set how multiple lines are spaced apart from each other.
+* flex-start: Lines are packed at the top of the container.
+* flex-end: Lines are packed at the bottom of the container.
+* center: Lines are packed at the vertical center of the container.
+* space-between: Lines display with equal spacing between them.
+* space-around: Lines display with equal spacing around them.
+* stretch: Lines are stretched to fit the container.
+* This can be confusing, but align-content determines the **spacing between lines**, while align-items determines **how the items as a whole are aligned within the container**. When there is only one line, align-content has no effect.
+```
+#pond {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column-reverse;
+  align-content: center;
+}
+```
 
