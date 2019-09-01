@@ -73,4 +73,54 @@ EXAMPLE: $('li').html('Updated')  <-- Updates the content of the <li> to the tex
 ###### Chaining: 
 `$('li[id="grocery"]').hide().delay(500).fadeIn(1400);`
 
+***
+
+
+# Change Content
+```
+$(function() {
+  $('li:contains("walnut")').text('almonds');
+  $('li.hot').html(function() {
+   return '<em>' + $(this).text() + '</em>';
+  });
+  $('li#one').remove();
+});
+```
+
+***
+
+# Insert New Elements
+1. Create new element
+2. Use method to insert content
+```
+$(function() {
+  $('ul').before('<p>Just Updated</p>');
+  $('li.hot').prepend('+ ');
+  const $newListItem = $('<li><em>gluten-free</em> soy sauce</li>');
+$('li:last').after($newListItem);
+});
+```
+
+# Working with Attributes
+```
+$(function() {
+  $('li#three').removeClass('hot');
+  $('li.hot').addClass('favorite');
+  $('ul').attr('id, 'group')
+})
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
